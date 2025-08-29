@@ -1,0 +1,60 @@
+{
+    "categories": [
+        {
+            "name": "ゲーム",
+            "keywords": ["Nintendo Switch", "PlayStation 5", "Xbox", "ゲームソフト"],
+            "min_discount": 15,
+            "max_price": 20000
+        },
+        {
+            "name": "家電",
+            "keywords": ["掃除機", "冷蔵庫", "洗濯機", "電子レンジ", "炊飯器"],
+            "min_discount": 20,
+            "max_price": 50000
+        },
+        {
+            "name": "スマートフォン",
+            "keywords": ["iPhone", "Android", "スマートフォン", "スマホ"],
+            "min_discount": 10,
+            "max_price": 100000
+        },
+        {
+            "name": "パソコン",
+            "keywords": ["ノートパソコン", "デスクトップPC", "タブレット", "iPad"],
+            "min_discount": 15,
+            "max_price": 150000
+        },
+        {
+            "name": "カメラ",
+            "keywords": ["デジタルカメラ", "一眼レフ", "ミラーレス", "レンズ"],
+            "min_discount": 20,
+            "max_price": 200000
+        },
+        {
+            "name": "オーディオ",
+            "keywords": ["ヘッドホン", "イヤホン", "スピーカー", "ワイヤレスイヤホン"],
+            "min_discount": 25,
+            "max_price": 30000
+        }
+    ],
+    "popular_products": [
+        "B08L5TNJHG",  // Nintendo Switch
+        "B09DFHJTF5",  // PlayStation 5
+        "B08H75RTZ8",  // Xbox Series X
+        "B07ZPNLGDP",  // AirPods Pro
+        "B08L8BBWWH"   // iPad Air
+    ],
+    "check_schedule": {
+        "interval_minutes": 60,
+        "daily_summary_time": "21:00",
+        "maintenance_day": "monday",
+        "maintenance_time": "03:00"
+    },
+    "tweet_settings": {
+        "max_tweets_per_day": 20,
+        "min_time_between_tweets_minutes": 30,
+        "include_images": true,
+        "include_hashtags": true
+    }
+}
+
